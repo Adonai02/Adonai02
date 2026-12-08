@@ -1,0 +1,9 @@
+### Abel Adonai Hernandez Sanchez
+
+MSAI student at the University of Texas at Austin. I build AI systems whose outputs can be checked: a guarantee a safety committee can verify, a grade that comes from a test and not from a conversation, a report that is checked before a human signs it.
+
+| Project | Question | Evidence |
+|---|---|---|
+| [**Silence with a Safety Net**](https://github.com/Adonai02/silence-with-a-safety-net) | Can a small model quiet false ICU ventricular-tachycardia alarms behind a statistically certified promise? | [10-page report](https://github.com/Adonai02/silence-with-a-safety-net/blob/main/docs/report.pdf). AUC 0.938 over 5 seeds. A 5% promise certified in 4 of 5 seeds and quieted 46.8% of false alarms. External validation on a second dataset. |
+| [**Feynman**](https://github.com/Adonai02/feynman) | Can code, not only a prompt, hold an LLM tutor to learning-science rules? | Used for six weeks in my own courses. A negative result (no lesson reached a graded check) led to an evidence-based redesign. Evaluation is in progress. |
+| [**From Pixels to Plain Language**](https://github.com/Adonai02/pixels-to-plain-language) | How do you take a medical image to a report a person can trust: segmentation, measurements, a constrained LLM report, automatic checks and human review? | A tutorial notebook with outputs and a Gradio app. |
