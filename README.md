@@ -1,6 +1,6 @@
 ### Abel Adonai Hernandez Sanchez
 
-MSAI student at the University of Texas at Austin. I build AI systems whose outputs can be checked: a guarantee a safety committee can verify, a grade that comes from a test and not from a conversation, a report that is checked before a human signs it.
+Principal AI Engineer and MSAI student at the University of Texas at Austin. I see AI as a tool for doing great work in other fields, above all work that gives people time back to be human. Healthcare and education are the fields I keep coming back to.
 
 | Project | Question | Evidence |
 |---|---|---|
